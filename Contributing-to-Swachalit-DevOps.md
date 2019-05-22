@@ -4,4 +4,5 @@ Swachalit is the event management and automation platform for the [null Communit
 2. Helping developers with guidance as a mentor
 3. Taking care of CI/CD pipeline for production Ops
 4. Taking care of logging, monitoring and alerting for SecOps
+5. Maintaining the wiki with useful documentation
 
