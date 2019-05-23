@@ -4,3 +4,9 @@ Welcome to the Swachalit wiki!
 
 * [Getting Started with Running Swachalit](https://github.com/null-open-security-community/swachalit/blob/master/README.md)
 * [Contributing to Swachalit Development and Operations](contributing-to-swachalit-devops)
+
+## Webinar on Contributing to Swachalit
+
+* [Webinar Series Plan](swachalit-webinar-plan)
+* [Webinar Session #1](swachalit-webinar-session-1)
+
