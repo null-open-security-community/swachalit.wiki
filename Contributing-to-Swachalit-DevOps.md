@@ -6,3 +6,10 @@ Swachalit is the event management and automation platform for the [null Communit
 4. Taking care of logging, monitoring and alerting for SecOps
 5. Maintaining the wiki with useful documentation
 
+## Technologies Used
+
+1. Ruby on Rails
+2. Bootstrap, jQuery, jQuery UI
+3. MySQL
+4. Docker
+5. Bitbucket Pipelines
