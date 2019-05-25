@@ -2,7 +2,7 @@ Welcome to the Swachalit wiki!
 
 ## Useful Pages
 
-* [Getting Started with Running Swachalit](https://github.com/null-open-security-community/swachalit/blob/master/README.md)
+* [Getting Started with Running Swachalit for Development](https://github.com/null-open-security-community/swachalit/blob/master/doc/developer-guide-docker-compose.md)
 * [Contributing to Swachalit Development and Operations](contributing-to-swachalit-devops)
 
 ## Webinar on Contributing to Swachalit
