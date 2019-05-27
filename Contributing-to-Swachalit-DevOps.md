@@ -13,3 +13,22 @@ Swachalit is the event management and automation platform for the [null Communit
 3. MySQL
 4. Docker
 5. Bitbucket Pipelines
+
+## Contributing Code
+
+We follow the fork and merge model for Swachalit development in Github. The workflow involves:
+
+1. Fork the repository in Github
+2. Clone your forked repository
+3. Create a new branch from master (e.g. feature-add-xyz / fix-for-22)
+4. Add your code
+5. Push to your forked repository to the newly created branch
+6. Raise pull request (PR) against this repository's master
+
+> Always ensure your forked repository's master is synced with upstream master (this repository) before you start working on any feature.
+
+For detailed guide on this workflow, refer to [Github - Creating a Pull Request from Fork](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork)
+
+## Contributing to Production Ops
+
+TBD
