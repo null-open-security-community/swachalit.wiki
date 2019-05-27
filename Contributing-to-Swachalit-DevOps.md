@@ -32,3 +32,10 @@ For detailed guide on this workflow, refer to [Github - Creating a Pull Request 
 ## Contributing to Production Ops
 
 TBD
+
+## Learning Technologies
+
+### Ruby and Rails
+
+* [Ruby - Pragmatic Programmers Guide](http://ruby-doc.com/docs/ProgrammingRuby/)
+* [Ruby on Rails - Getting Started](https://guides.rubyonrails.org/getting_started.html)
