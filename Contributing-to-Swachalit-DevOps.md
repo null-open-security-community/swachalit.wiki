@@ -37,5 +37,10 @@ TBD
 
 ### Ruby and Rails
 
+Learning Ruby Language
+
 * [Ruby - Pragmatic Programmers Guide](http://ruby-doc.com/docs/ProgrammingRuby/)
+
+Learning Ruby on Rails Framework
+
 * [Ruby on Rails - Getting Started](https://guides.rubyonrails.org/getting_started.html)
