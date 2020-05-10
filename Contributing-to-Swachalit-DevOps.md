@@ -31,7 +31,7 @@ For detailed guide on this workflow, refer to [Github - Creating a Pull Request 
 
 ## Contributing to Production Ops
 
-TBD
+Production server access is limited volunteers as required.
 
 ## Learning Technologies
 
