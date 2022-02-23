@@ -22,3 +22,10 @@ Couple of things left.
 Validation and verification process.
 admin intervention
 how should you put the points across this as some idea might be too simple (creating new quantum resistent ciphers) or very tough (is even or is odd with upper limit of 100 as input)
+
+
+#### Related Issues
+
+* [https://github.com/null-open-security-community/swachalit/issues/46](https://github.com/null-open-security-community/swachalit/issues/46)
+
+* [https://github.com/null-open-security-community/swachalit/issues/47](https://github.com/null-open-security-community/swachalit/issues/47)
