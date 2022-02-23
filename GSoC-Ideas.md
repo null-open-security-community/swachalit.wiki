@@ -5,15 +5,15 @@
 1. Ideator submits an idea. Lets say they want to add a rot13 encoder in OWASP ZAP or a standalone tool for rot13.
 2. Ideator provides details like
 
-a. Idea name
-b. Idea description
-c. Associated Projects. (only accept opensource tools list)
-d. is this already raised as an issue in repo if yes please reference
-e. Why you think its a good fit.
+* Idea name
+* Idea description
+* Associated Projects. (only accept open source tools list)
+* is this already raised as an issue in repo if yes please reference
+* Why you think it's a good fit.
 
 3. Once submitted idea will be visible to people.
 
-Lets say our leet ninja hacker anant picks this task and designs a AI driven rot13 encoder. They can then come login and open that same idea and submit details.
+Let's say our leet ninja hacker anant picks this task and designs a AI driven rot13 encoder. They can then come login and open that same idea and submit details.
 
 a. Code commit:
 b. Pull request to project
