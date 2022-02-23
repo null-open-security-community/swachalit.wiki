@@ -29,3 +29,8 @@ how should you put the points across this as some idea might be too simple (crea
 * [https://github.com/null-open-security-community/swachalit/issues/46](https://github.com/null-open-security-community/swachalit/issues/46)
 
 * [https://github.com/null-open-security-community/swachalit/issues/47](https://github.com/null-open-security-community/swachalit/issues/47)
+
+
+# Idea 2 : Upgrade Rails
+
+The rails version in use is a old version the whole portal needs a rails upgrade and related checks.
