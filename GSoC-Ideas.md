@@ -1,6 +1,9 @@
 ## This page will be populated with specific ideas that can be taken up by contributors
 
 # Idea 1. Gamification of Portal: Idea bucket
+
+*Estimated time required* : 175 Mentor
+
 **Details**
 1. Ideator submits an idea. Lets say they want to add a rot13 encoder in OWASP ZAP or a standalone tool for rot13.
 2. Ideator provides details like
@@ -39,3 +42,5 @@ Couple of things left.
 # Idea 2 : Upgrade Rails
 
 The rails version in use is an old version the whole portal needs a rails upgrade and related checks.
+
+*Estimated time required* : 175 Mentor
