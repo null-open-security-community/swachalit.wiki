@@ -1,8 +1,9 @@
 ## This page will be populated with specific ideas that can be taken up by contributors
 
 ## Mentor
-Abhisek Datta
-Anant Shrivastava
+
+* Abhisek Datta
+* Anant Shrivastava
 
 
 ## Skill Required
