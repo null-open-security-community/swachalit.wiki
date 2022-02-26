@@ -2,8 +2,8 @@
 
 ## Mentor
 
-* Abhisek Datta
-* Anant Shrivastava
+* [Abhisek Datta](https://github.com/abhisek)
+* [Anant Shrivastava](https://github.com/anantshri)
 
 
 ## Skill Required
