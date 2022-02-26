@@ -10,13 +10,9 @@
 1. Ruby on Rails
 2. HTML / JS / CSS
 
-# Idea 1. Gamification of Portal: Idea bucket
 
-**Estimated time required** : 175 Hours
+## Ideation process
 
-**Difficulty Level**: Medium
-
-**Details**
 1. Ideator submits an idea. Lets say they want to add a rot13 encoder in OWASP ZAP or a standalone tool for rot13.
 2. Ideator provides details like
 
@@ -43,6 +39,18 @@ Couple of things left.
 * admin intervention
 * how should you put the points across this as some idea might be too simple (creating new quantum resistent ciphers) or very tough (is even or is odd with upper limit of 100 as input)
 
+# Ideas
+
+We have listed ideas based on existing issues raised in the system. Some of these ideas have had partial work done by volunteers earlier. participants are free to take up and continue the work or do things from scratch. 
+
+# Idea 1. Gamification of Portal
+
+**Details**
+The swachalit portal is currently geared towards organizing event and give good benefits to organizers. We would like to add gamification process in the setup to encourage more user participation.
+
+**Estimated time required** : 175 Hours
+
+**Difficulty Level**: Medium
 
 #### Related Issues
 
@@ -55,7 +63,27 @@ Couple of things left.
 
 The rails version in use is an old version the whole portal needs a rails upgrade and related checks.
 
+#### Related Issues
+* [https://github.com/null-open-security-community/swachalit/issues/59](https://github.com/null-open-security-community/swachalit/issues/59)
+
+
 **Estimated time required** : 175 Hours
 
 **Difficulty Level**: Medium
 
+# Idea 3 : User profile beautification
+
+The portal is geared towards community organizers and have less focus on the user profile. we would like to make user profile more attractive and visible.
+
+#### Related issues
+* [https://github.com/null-open-security-community/swachalit/issues/79](https://github.com/null-open-security-community/swachalit/issues/79)
+* [https://github.com/null-open-security-community/swachalit/issues/32](https://github.com/null-open-security-community/swachalit/issues/32)
+* [https://github.com/null-open-security-community/swachalit/issues/52](https://github.com/null-open-security-community/swachalit/issues/52)
+* [https://github.com/null-open-security-community/swachalit/issues/40](https://github.com/null-open-security-community/swachalit/issues/40)
+
+# Idea 4 : API Layer for Swachalit
+
+Rails already provides easy approach to json objects but the API layer is not defined and the project needs a defined api layer along with specifications.
+
+#### Related issues
+* [https://github.com/null-open-security-community/swachalit/issues/23](https://github.com/null-open-security-community/swachalit/issues/23)
