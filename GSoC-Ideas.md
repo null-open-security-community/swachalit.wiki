@@ -1,8 +1,19 @@
 ## This page will be populated with specific ideas that can be taken up by contributors
 
+## Mentor
+Abhisek Datta
+Anant Shrivastava
+
+
+## Skill Required
+1. Ruby on Rails
+2. HTML / JS / CSS
+
 # Idea 1. Gamification of Portal: Idea bucket
 
-*Estimated time required* : 175 Mentor
+**Estimated time required** : 175 Minutes
+
+**Difficulty Level**: Medium
 
 **Details**
 1. Ideator submits an idea. Lets say they want to add a rot13 encoder in OWASP ZAP or a standalone tool for rot13.
@@ -43,4 +54,7 @@ Couple of things left.
 
 The rails version in use is an old version the whole portal needs a rails upgrade and related checks.
 
-*Estimated time required* : 175 Mentor
+**Estimated time required** : 175 Minutes
+
+**Difficulty Level**: Medium
+
