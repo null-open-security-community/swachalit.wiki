@@ -12,7 +12,7 @@
 
 # Idea 1. Gamification of Portal: Idea bucket
 
-**Estimated time required** : 175 Minutes
+**Estimated time required** : 175 Hours
 
 **Difficulty Level**: Medium
 
@@ -55,7 +55,7 @@ Couple of things left.
 
 The rails version in use is an old version the whole portal needs a rails upgrade and related checks.
 
-**Estimated time required** : 175 Minutes
+**Estimated time required** : 175 Hours
 
 **Difficulty Level**: Medium
 
